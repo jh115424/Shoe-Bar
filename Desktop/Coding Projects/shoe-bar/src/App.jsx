@@ -1,4 +1,5 @@
 import TopBar from "./Components/TopBar"
+import ShoeSearch from "./Components/ShoeSearch"
 
 
 function App() {
@@ -7,6 +8,8 @@ function App() {
   return (
     <>
 <TopBar/>
+<ShoeSearch/>
+
     </>
   )
 }

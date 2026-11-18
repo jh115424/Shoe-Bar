@@ -1,12 +1,29 @@
+.topHeaderBarContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .barName {
   color: black;
   font-weight: 600;
   font-family: Playfair Display;
-  font-size: 24px;
+  font-size: 32px;
 }
 
 .barName span {
   color: #c45c3a;
   font-family: Playfair Display;
-  font-size: 24px;
+  font-size: 32px;
 }
+
+.barNameMotto {
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.underLine {
+  color: gray;
+  border-bottom: 1px solid #e8e3de;
+}
+

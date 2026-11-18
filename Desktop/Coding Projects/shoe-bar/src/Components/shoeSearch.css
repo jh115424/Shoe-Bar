@@ -1,0 +1,31 @@
+.heroTitle {
+  font-size: 46px;
+}
+
+.heroSub {
+  color: gray;
+  font-size: 23px;
+  line-height: 0.1;
+}
+
+.searchBarContainer {
+  width: 100%;
+}
+
+.searchBar::placeholder {
+  text-indent: 20px;
+
+  color: rgb(108, 108, 116);
+}
+
+.searchBar {
+  width: 600px;
+  height: 50px;
+  border-radius: 50px;
+}
+
+.underLineTwo {
+  color: gray;
+  border-bottom: 1px solid #e8e3de;
+  margin-top: 50px;
+}

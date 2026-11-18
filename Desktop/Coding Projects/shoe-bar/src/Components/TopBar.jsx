@@ -2,11 +2,15 @@ import "./topBar.css";
 
 export default function TopBar() {
   return (
-    <div className="topHeaderBarContainer">
-      <p className="barName">
-        Shoe<span>Bar</span>
-      </p>
-    </div>
+    <>
+      <div className="topHeaderBarContainer">
+        <p className="barName">
+          Shoe<span>Bar</span>
+        </p>
+        <div className="barNameMotto">AI Shoe Finder</div>
+      </div>
+      <div className="underLine"></div>
+    </>
   );
 }
 
