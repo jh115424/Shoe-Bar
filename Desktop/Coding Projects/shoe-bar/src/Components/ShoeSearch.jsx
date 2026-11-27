@@ -15,7 +15,7 @@ export default function ShoeSearch() {
 
     try {
       const response = await searchShoes(query);
-      setResults(response.hits);
+      setResults(response.productGroupings[0].products);
     } catch {
       setError("No shoes found, try again");
     } finally {
@@ -27,7 +27,7 @@ export default function ShoeSearch() {
       setLoading(true);
       try {
         const response = await searchShoes(query);
-        setResults(response.hits);
+        setResults(response.productGroupings[0].products);
       } catch {
         setError("No shoes found, try again");
       } finally {
@@ -67,10 +67,8 @@ export default function ShoeSearch() {
       <div className="cardContainer">
         <div className="shoeCards">
           {results
-            .filter((shoe) => shoe.tags.includes(query))
-            .sort((a, b) => b.likes - a.likes)
             .map((shoe) => {
-      return (<img src={shoe.webformatURL} key={shoe.id} />)
+      return (<img src={shoe.colorwayImages.squarishURL} key={shoe.globalProductId} />)
             })}
         </div>
       </div>

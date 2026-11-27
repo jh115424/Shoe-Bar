@@ -1,6 +1,12 @@
 export const searchShoes = async (query) => {
   const response = await fetch(
-    `https://pixabay.com/api/?key=${import.meta.env.VITE_PIXABAY_API_KEY}&q=${query}`,
+    `https://api.pckt.sh/v1/nike/search?query=${query}`,
+    {
+      method: "GET",
+      headers: {
+        Authorization: `Bearer ${import.meta.env.VITE_KICKSDB_API_KEY}`,
+      },
+    },
   );
 
   if (!response.ok) {
