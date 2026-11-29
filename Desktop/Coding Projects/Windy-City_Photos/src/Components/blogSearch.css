@@ -1,0 +1,53 @@
+.heroTitle {
+  font-size: 46px;
+}
+
+.heroSub {
+  color: gray;
+  font-size: 23px;
+  line-height: 0.1;
+}
+
+.underLineTwo {
+  color: gray;
+  border-bottom: 1px solid #e8e3de;
+  margin-top: 50px;
+}
+
+
+.searchBarContainer {
+  display: flex;
+  gap: 10px;
+  max-width: 560px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border: 1.5px solid #E8E3DE;
+  border-radius: 50px;
+  padding: 6px 6px 6px 20px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+}
+
+.searchBar {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  min-width: 0;
+}
+
+.searchBar::placeholder {
+  color: #7A7570;
+}
+
+.findButton {
+  background: #C45C3A;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
