@@ -14,7 +14,7 @@ export default function TopBar() {
         </div>
         <img src={chicagoSkyline} className="headerSkyline" />
       </div>
-      <div className="underLine"></div>
+   
     </>
   );
 }

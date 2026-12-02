@@ -1,0 +1,17 @@
+.filterBarContainer {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+}
+
+.filterButton,
+.parksButton,
+.skyLineButton,
+.nightButton,
+.foodButton {
+  width: 120px;
+  height: 40px;
+  border-radius: 5px;
+  
+}
